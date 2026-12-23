@@ -27,3 +27,18 @@
 // let a=Symbol("pramod");
 // let b=Symbol("pramod");
 // console.log(a==b);
+
+
+// primitive data types are immutable and are stored in stack memory. They include:
+// 1. Number
+// 2. String
+// 3. Boolean
+// 4. Null
+// 5. Undefined
+// 6. Symbol
+// 7. BigInt
+
+// Non-primitive data types are mutable and are stored in heap memory. They include:
+// 1. Object
+// 2. Array
+// 3. Function

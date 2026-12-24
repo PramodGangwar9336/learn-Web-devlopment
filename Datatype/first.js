@@ -42,3 +42,12 @@
 // 1. Object
 // 2. Array
 // 3. Function
+
+
+const student={
+    name:"pramod",
+    age:25,
+
+}
+student.name="rahul";
+console.log(student); 

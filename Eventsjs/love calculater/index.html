@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Calculator</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ff758c, #ff7eb3, #a18cd1);
+        }
+
+        #first {
+            width: 90%;
+            max-width: 420px;
+            padding: 35px 25px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        h1 {
+            color: #e63970;
+            margin-bottom: 25px;
+        }
+
+        #first div {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #444;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            border: 2px solid #eee;
+            border-radius: 10px;
+            font-size: 16px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus {
+            border-color: #ff5c8a;
+            box-shadow: 0 0 8px rgba(255, 92, 138, 0.2);
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #ff416c, #ff4b2b);
+            color: white;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 65, 108, 0.4);
+        }
+
+        #res {
+            margin-top: 25px;
+            margin-bottom: 0;
+            font-size: 22px;
+            color: #e63970;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Love Calculator</h1>
+
+    <div id="first">
+        <div>
+            <label for="name1">Name 1:</label>
+            <input type="text" id="girl" name="name1" placeholder="Enter first name">
+        </div>
+
+        <div>
+            <label for="name2">Name 2:</label>
+            <input type="text" id="boys" name="name2" placeholder="Enter second name">
+        </div>
+
+        <button type="submit">Calculate Love ❤️</button>
+
+        <h1 id="res">Result is:</h1>
+    </div>
+
+    <script src="first.js"></script>
+</body>
+</html>
